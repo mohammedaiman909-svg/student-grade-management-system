@@ -1,0 +1,9 @@
+# Compiled programs
+*.exe
+*.o
+
+# Student data
+students.dat
+
+# VS Code settings
+.vscode/
